@@ -28,7 +28,7 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 
 **User story FR-M1:** As a player, I want to select towers and place a maximum of five on the grid so that I can defend my home base from incoming monsters.
 
-**Acceptance criteria:**
+**Acceptance criteria**
 
 - Given that fewer than five towers have been placed, when the player selects a valid tower position, then the selected tower is placed on the grid.
 
@@ -42,7 +42,7 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 
 **User story FR-M2:** As the system architecture, I want to extract the current combat state from Flame and pass it to a `dart_eval` sandbox so that game logic can be executed dynamically without needing an app restart or a new AOT compilation.
 
-**Acceptance criteria:**
+**Acceptance criteria**
 
 - Given an active Flame combat session, when the dynamic evaluation step is triggered, then the current combat state is serialised into the agreed state representation and passed to the `dart_eval` sandbox.
 
@@ -58,7 +58,7 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 
 **User story FR-S1:** As a player, I want enemies to be worth different point values so that I can track my score and measure my success as the waves get progressively harder.
 
-**Acceptance criteria:**
+**Acceptance criteria**
 
 - Given two enemy types with different configured values, when the player defeats them, then the score increases by the corresponding value for each enemy.
 
@@ -72,7 +72,7 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 
 **User story FR-S2:** As a researcher, I want to capture telemetry data on which towers are placed most frequently so that I can analyse optimal player strategies and eventually power a dynamic recommender system.
 
-**Acceptance criteria:**
+**Acceptance criteria**
 
 - Given that a player places a tower, when the placement succeeds, then a local telemetry event records the tower type and placement event.
 
@@ -88,7 +88,7 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 
 **User story FR-C1:** As a player, I want to merge two towers in the incubator to create a unique tower so that I can discover new defences and achieve a higher score.
 
-**Acceptance criteria:**
+**Acceptance criteria**
 
 - Given two compatible towers in the incubator, when the player confirms the merge, then the two input towers are removed and the defined unique tower is created.
 
@@ -102,7 +102,7 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 
 **User story FR-C2:** As the system architecture, I want to log player choices and victory metrics locally so that the data can later be formatted and fed into a dynamic recommender system.
 
-**Acceptance criteria:**
+**Acceptance criteria**
 
 - Given that the player makes a tracked choice, when the choice is completed, then a local log entry records the choice and its timestamp.
 
