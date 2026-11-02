@@ -10,23 +10,23 @@ This document translates the project’s initial user stories into functional re
 
 The project is being developed iteratively using an Agile/Scrum-inspired approach. The requirements should therefore be treated as a prioritised product backlog: Must Have items define the initial product increment, while Should Have and Could Have items can be scheduled into later iterations if they remain compatible with the project’s time and research scope.
 
-# MoSCoW Prioritisation
+# Requirement Taxonomy
 
-The MoSCoW method is used to control scope:
+Each functional requirement has an identifier in the form `FR-XN`. The identifier is structured as follows:
 
-- **Must Have:** Essential for the minimum viable product or for testing the central architectural experiment.
+- `FR` identifies the item as a functional requirement.
 
-- **Should Have:** Important and valuable, but the system can still function without it in the first product increment.
+- `X` identifies the MoSCoW priority: `M` means Must Have, `S` means Should Have, `C` means Could Have, and `W` means Won’t Have.
 
-- **Could Have:** Desirable enhancements that are implemented only if sufficient time and resources remain.
+- `N` is the sequential number of the requirement within the project backlog.
 
-- **Won’t Have:** Explicitly excluded from the current project scope, although it may be reconsidered in future work.
+For example, `FR-M2` means the second functional requirement assigned the Must Have priority. The identifier is used to refer to the requirement consistently across the requirements document, implementation tasks, tests, and future Scrum sprint planning.
 
 # Must Have Requirements
 
 ## Player Persona
 
-**FR-M1 — User story:** As a player, I want to select towers and place a maximum of five on the grid so that I can defend my home base from incoming monsters.
+**User story FR-M1:** As a player, I want to select towers and place a maximum of five on the grid so that I can defend my home base from incoming monsters.
 
 **Acceptance criteria:**
 
@@ -40,7 +40,7 @@ The MoSCoW method is used to control scope:
 
 ## System Architecture Persona
 
-**FR-M2 — User story:** As the system architecture, I want to extract the current combat state from Flame and pass it to a `dart_eval` sandbox so that game logic can be executed dynamically without needing an app restart or a new AOT compilation.
+**User story FR-M2:** As the system architecture, I want to extract the current combat state from Flame and pass it to a `dart_eval` sandbox so that game logic can be executed dynamically without needing an app restart or a new AOT compilation.
 
 **Acceptance criteria:**
 
@@ -56,7 +56,7 @@ The MoSCoW method is used to control scope:
 
 ## Player Persona
 
-**FR-S1 — User story:** As a player, I want enemies to be worth different point values so that I can track my score and measure my success as the waves get progressively harder.
+**User story FR-S1:** As a player, I want enemies to be worth different point values so that I can track my score and measure my success as the waves get progressively harder.
 
 **Acceptance criteria:**
 
@@ -70,7 +70,7 @@ The MoSCoW method is used to control scope:
 
 ## Researcher Persona
 
-**FR-S2 — User story:** As a researcher, I want to capture telemetry data on which towers are placed most frequently so that I can analyse optimal player strategies and eventually power a dynamic recommender system.
+**User story FR-S2:** As a researcher, I want to capture telemetry data on which towers are placed most frequently so that I can analyse optimal player strategies and eventually power a dynamic recommender system.
 
 **Acceptance criteria:**
 
@@ -86,7 +86,7 @@ The MoSCoW method is used to control scope:
 
 ## Player Persona
 
-**FR-C1 — User story:** As a player, I want to merge two towers in the incubator to create a unique tower so that I can discover new defences and achieve a higher score.
+**User story FR-C1:** As a player, I want to merge two towers in the incubator to create a unique tower so that I can discover new defences and achieve a higher score.
 
 **Acceptance criteria:**
 
@@ -100,7 +100,7 @@ The MoSCoW method is used to control scope:
 
 ## System Architecture Persona
 
-**FR-C2 — User story:** As the system architecture, I want to log player choices and victory metrics locally so that the data can later be formatted and fed into a dynamic recommender system.
+**User story FR-C2:** As the system architecture, I want to log player choices and victory metrics locally so that the data can later be formatted and fed into a dynamic recommender system.
 
 **Acceptance criteria:**
 
