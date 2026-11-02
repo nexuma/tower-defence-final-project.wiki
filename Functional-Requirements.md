@@ -10,7 +10,7 @@ This document translates the project’s initial user stories into functional re
 
 The project is being developed iteratively using an Agile/Scrum-inspired approach. The requirements should therefore be treated as a prioritised product backlog: Must Have items define the initial product increment, while Should Have and Could Have items can be scheduled into later iterations if they remain compatible with the project’s time and research scope.
 
-# Requirement Taxonomy
+# Requirement Identification Scheme
 
 Each functional requirement has an identifier in the form `FR-XN`. The identifier is structured as follows:
 
