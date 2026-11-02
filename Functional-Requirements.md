@@ -115,27 +115,3 @@ For example, `FR-M2` means the second functional requirement assigned the Must H
 # Won’t Have Requirements
 
 No requirements have currently been assigned to the Won’t Have category. Requirements placed in this category would be explicitly excluded from the current project scope and would not be scheduled into the planned increments.
-
-# Prioritised Product Backlog
-
-Table <a href="#tab:requirements" data-reference-type="ref" data-reference="tab:requirements">1</a> provides a compact backlog view for planning iterations or Scrum sprints.
-
-<div id="tab:requirements">
-
-| **ID** | **Priority** | **Requirement**                                                               |
-|:-------|:-------------|:------------------------------------------------------------------------------|
-| **ID** | **Priority** | **Requirement**                                                               |
-| FR-M1  | Must Have    | Place a maximum of five towers on the grid to defend the home base.           |
-| FR-M2  | Must Have    | Pass combat state from Flame to a `dart_eval` sandbox for dynamic game logic. |
-| FR-S1  | Should Have  | Assign different point values to enemy types and use them for player scoring. |
-| FR-S2  | Should Have  | Capture telemetry about frequently placed towers.                             |
-| FR-C1  | Could Have   | Merge two towers to create a unique tower.                                    |
-| FR-C2  | Could Have   | Log player choices and victory metrics locally.                               |
-
-Prioritised functional requirements
-
-</div>
-
-# Agile Use
-
-At the start of each iteration, the team can select a small number of requirements from the backlog and break them into implementation tasks, tests, and acceptance criteria. A requirement should be considered complete only when its behaviour has been implemented, tested, and demonstrated. The backlog can be updated after each review if project findings or supervisor feedback change the priority of a requirement.
