@@ -26,11 +26,7 @@ The MoSCoW method is used to control scope:
 
 ## Player Persona
 
-- **FR-M1 — Tower placement:** The system shall allow the player to select towers and place a maximum of five towers on the game grid. The placed towers shall be usable to defend the home base from incoming monsters.
-
-This requirement defines the basic game loop. Without tower placement and a limit on the number of towers, there is no meaningful defensive gameplay.
-
-**User story:** As a player, I want to select towers and place a maximum of five on the grid so that I can defend my home base from incoming monsters.
+**FR-M1 — User story:** As a player, I want to select towers and place a maximum of five on the grid so that I can defend my home base from incoming monsters.
 
 **Acceptance criteria:**
 
@@ -40,13 +36,11 @@ This requirement defines the basic game loop. Without tower placement and a limi
 
 - Given that the player selects an invalid or occupied position, when they attempt to place a tower, then the placement is rejected and no existing tower is moved or removed.
 
+**Rationale:** This requirement defines the basic game loop. Without tower placement and a limit on the number of towers, there is no meaningful defensive gameplay.
+
 ## System Architecture Persona
 
-- **FR-M2 — Dynamic combat logic:** The system shall extract the current combat state from the Flame game engine and pass that state to a `dart_eval` sandbox. The sandbox shall be capable of executing game logic dynamically without requiring an application restart or a new ahead-of-time compilation.
-
-This requirement is the central architectural experiment of the project. The game may be playable without dynamic evaluation, but the project objective depends on demonstrating this Flame-to-`dart_eval` boundary.
-
-**User story:** As the system architecture, I want to extract the current combat state from Flame and pass it to a `dart_eval` sandbox so that game logic can be executed dynamically without needing an app restart or a new AOT compilation.
+**FR-M2 — User story:** As the system architecture, I want to extract the current combat state from Flame and pass it to a `dart_eval` sandbox so that game logic can be executed dynamically without needing an app restart or a new AOT compilation.
 
 **Acceptance criteria:**
 
@@ -56,15 +50,13 @@ This requirement is the central architectural experiment of the project. The gam
 
 - Given that the game is already running, when new evaluable logic is supplied, then the logic can be executed without restarting the application or producing a new AOT compilation.
 
+**Rationale:** This requirement is the central architectural experiment of the project. The game may be playable without dynamic evaluation, but the project objective depends on demonstrating this Flame-to-`dart_eval` boundary.
+
 # Should Have Requirements
 
 ## Player Persona
 
-- **FR-S1 — Enemy scoring:** The system should assign different point values to different enemy types. The player should be able to use the resulting score to measure success as game waves become progressively more difficult.
-
-Different enemy values improve feedback, enjoyment, and progression. However, the core defensive game loop can function without a fully developed scoring system.
-
-**User story:** As a player, I want enemies to be worth different point values so that I can track my score and measure my success as the waves get progressively harder.
+**FR-S1 — User story:** As a player, I want enemies to be worth different point values so that I can track my score and measure my success as the waves get progressively harder.
 
 **Acceptance criteria:**
 
@@ -74,13 +66,11 @@ Different enemy values improve feedback, enjoyment, and progression. However, th
 
 - Given that waves become progressively harder, when the player defeats enemies in later waves, then the score continues to reflect the configured values of those enemies.
 
+**Rationale:** Different enemy values improve feedback, enjoyment, and progression. However, the core defensive game loop can function without a fully developed scoring system.
+
 ## Researcher Persona
 
-- **FR-S2 — Tower telemetry:** The system should capture telemetry data describing which towers are placed most frequently. The data should support analysis of player strategies and provide a possible foundation for a future dynamic recommender system.
-
-Telemetry supports the research goals but is not required for the game to be playable. The first implementation should therefore remain lightweight, such as a local structure recording tower-placement events.
-
-**User story:** As a researcher, I want to capture telemetry data on which towers are placed most frequently so that I can analyse optimal player strategies and eventually power a dynamic recommender system.
+**FR-S2 — User story:** As a researcher, I want to capture telemetry data on which towers are placed most frequently so that I can analyse optimal player strategies and eventually power a dynamic recommender system.
 
 **Acceptance criteria:**
 
@@ -90,15 +80,13 @@ Telemetry supports the research goals but is not required for the game to be pla
 
 - Given that the game is played without a network connection, when tower placements occur, then the telemetry is retained locally rather than being silently discarded.
 
+**Rationale:** Telemetry supports the research goals but is not required for the game to be playable. The first implementation should therefore remain lightweight, such as a local structure recording tower-placement events.
+
 # Could Have Requirements
 
 ## Player Persona
 
-- **FR-C1 — Tower merging:** The system could allow the player to merge two towers in an incubator to create a unique tower. This feature could allow players to discover new defensive options and achieve a higher score.
-
-Tower merging could provide a distinctive gameplay mechanic, but it introduces additional algorithmic, interface, balancing, and testing complexity. It is therefore outside the immediate minimum viable product.
-
-**User story:** As a player, I want to merge two towers in the incubator to create a unique tower so that I can discover new defences and achieve a higher score.
+**FR-C1 — User story:** As a player, I want to merge two towers in the incubator to create a unique tower so that I can discover new defences and achieve a higher score.
 
 **Acceptance criteria:**
 
@@ -108,13 +96,11 @@ Tower merging could provide a distinctive gameplay mechanic, but it introduces a
 
 - Given a successful merge, when the resulting tower is displayed, then the player can identify its type and use it as a defensive tower.
 
+**Rationale:** Tower merging could provide a distinctive gameplay mechanic, but it introduces additional algorithmic, interface, balancing, and testing complexity. It is therefore outside the immediate minimum viable product.
+
 ## System Architecture Persona
 
-- **FR-C2 — Local outcome logging:** The system could log player choices and victory metrics locally. The logged data could later be formatted and supplied to a dynamic recommender system.
-
-This requirement is a possible future research direction rather than a fixed part of the initial project scope. It can be considered after the core architecture and gameplay loop have been demonstrated.
-
-**User story:** As the system architecture, I want to log player choices and victory metrics locally so that the data can later be formatted and fed into a dynamic recommender system.
+**FR-C2 — User story:** As the system architecture, I want to log player choices and victory metrics locally so that the data can later be formatted and fed into a dynamic recommender system.
 
 **Acceptance criteria:**
 
@@ -123,6 +109,8 @@ This requirement is a possible future research direction rather than a fixed par
 - Given that a game ends, when the player wins or loses, then the local log records the outcome and the relevant victory metrics.
 
 - Given a collection of local log entries, when the data is exported, then it is represented in a consistent format that can be processed by a future recommender system.
+
+**Rationale:** This requirement is a possible future research direction rather than a fixed part of the initial project scope. It can be considered after the core architecture and gameplay loop have been demonstrated.
 
 # Won’t Have Requirements
 
