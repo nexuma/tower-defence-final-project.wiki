@@ -1,3 +1,5 @@
+<!-- GENERATED from docs/requirements/functional_requirements.tex by make. Do not edit this copy: edit the source and run make publish-wiki. -->
+
 # Introduction
 
 This document translates the project’s initial user stories into functional requirements. The requirements are organised around three personas:

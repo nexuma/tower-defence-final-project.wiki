@@ -1,3 +1,5 @@
+<!-- GENERATED from docs/project-direction.md by make. Do not edit this copy: edit the source and run make publish-wiki. -->
+
 # Project Direction and Exploration Roadmap
 
 Last reviewed: 2 November 2026
@@ -178,6 +180,11 @@ This does **not** yet commit the project to building a complete recommender
 system, a production A/B-testing platform, or a commercial game.
 
 ## Existing prototype evidence
+
+> **Retired (9 November 2026).** The prototype has been demonstrated and is no
+> longer developed. The game is being rebuilt from scratch with the
+> structure in [architecture.md](Architecture). The findings below remain
+> valid evidence; the code is not reused.
 
 The project already contains a separate [`prototype` branch](https://github.com/nexuma/tower-defence-final-project/tree/prototype)
 with commit `26ae1e1` demonstrating a first Flame-to-`dart_eval` integration.
@@ -592,54 +599,8 @@ instead.
 
 ## Roadmap
 
-### Near term: establish evidence
-
-- freeze the functional-requirement baseline;
-- document the architecture and dynamic boundary;
-- review the prototype branch and record what is already proven;
-- reproduce the damage calculation with a focused automated test;
-- identify the smallest changes needed to make the script replaceable;
-- replace the default Flutter counter application with a minimal host;
-- implement a basic game state, board, towers, enemies, and waves;
-- start the structured event-log design;
-- record technical limitations and failed approaches as evidence.
-
-### Middle term: demonstrate the core experiment
-
-- implement the Flame-to-`dart_eval` bridge;
-- execute one small replaceable rule, such as damage calculation;
-- validate results and handle errors;
-- compare static and dynamic versions of the same rule;
-- measure execution time, memory where practical, and observable reliability;
-- implement only the minimum telemetry needed for the selected evaluation;
-- record whether the incubator is treated as a game mechanic, an optimisation
-  experiment, or both.
-
-### Later term: select and evaluate one application
-
-Choose the strongest evidence-supported application:
-
-- dynamic balancing;
-- genetic-algorithm configuration search;
-- a rule-based recommendation;
-- a limited configuration experiment; or
-- adaptive player-facing content;
-- dynamic telemetry collection;
-- multi-user comparison or strategy sharing.
-
-Do not implement several applications merely to make the project appear
-larger. A well-evaluated narrow result is more appropriate for a 20-credit
-project.
-
-### Final term: dissertation and presentation
-
-- report the original Hot Reload hypothesis and why it was rejected as the
-  production mechanism;
-- explain the alternatives and decision criteria;
-- describe the selected architecture and its boundaries;
-- evaluate the technical result against measurable criteria;
-- state clearly what was demonstrated, what was not demonstrated, and what
-  would be required for a larger recommender or A/B-testing system.
+The phased roadmap is kept in the [project plan](Project-Plan#phases), so the
+order of work is recorded in one place.
 
 ## Open questions
 

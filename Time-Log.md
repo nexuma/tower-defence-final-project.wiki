@@ -1,3 +1,5 @@
+<!-- GENERATED from docs/timelog.md by make. Do not edit this copy: edit the source and run make publish-wiki. -->
+
 # Project Time Log
 
 This log records the time spent on development, research, testing,

@@ -1,3 +1,5 @@
+<!-- GENERATED from docs/plan.md by make. Do not edit this copy: edit the source and run make publish-wiki. -->
+
 # Project Plan
 
 ## AI-use disclaimer
@@ -20,6 +22,8 @@ This is the high-level plan for the Level 4 individual project. It records the i
   records possible research directions and scope decisions.
 - The [Project Decision Log](Decision-Log) records important
   decisions and their reasoning.
+- The [Game Architecture](Architecture) records the game structure and
+  architecture decisions.
 - The [Project Time Log](Time-Log) records actual hours spent.
 - This file records the planned sequence, milestones, and broad weekly focus.
 
@@ -29,18 +33,13 @@ deliberately changed and the decision was recorded.
 
 ## Current project direction
 
-The current working direction is to:
+The research direction, the options considered and the decision gates are in
+the [Project Direction and Exploration Roadmap](Project-Direction).
 
-1. build a small Flutter and Flame tower-defence host;
-2. use the existing prototype evidence to develop a constrained
-   Flame-to-`dart_eval` runtime bridge;
-3. evaluate replaceability, validation, reliability, and performance;
-4. collect lightweight, structured telemetry; and
-5. select one focused application, such as dynamic balancing, configuration
-   search, recommendations, dynamic telemetry, or multi-user comparison.
+## Game architecture
 
-The possible applications remain under investigation. The project should not
-attempt to implement all of them.
+The game structure, architecture decisions (AD-1 to AD-5), and open
+architecture questions are documented in [architecture.md](Architecture).
 
 ## Week-by-week plan
 
@@ -73,32 +72,64 @@ one-time tasks:
 References: [#23](https://github.com/nexuma/tower-defence-final-project/issues/23)
 and [#24](https://github.com/nexuma/tower-defence-final-project/issues/24).
 
-## Scope control
+## Phases
 
-The implementation order should remain:
+### Near term: establish evidence
 
-```text
-Requirements and evidence
-  -> architecture and compatibility
-  -> minimal game host
-  -> dynamic runtime experiment
-  -> technical evaluation
-  -> one focused application
-  -> dissertation and presentation
-```
+- freeze the functional-requirement baseline;
+- document the architecture and dynamic boundary;
+- reproduce a dynamic damage calculation in the new code with a focused
+  automated test;
+- make the dynamic rule replaceable without restarting the application;
+- replace the default Flutter counter application with a minimal host;
+- implement a basic game state, board, towers, enemies, and waves;
+- start the structured event-log design;
+- record technical limitations and failed approaches as evidence.
 
-The following are candidate extensions rather than simultaneous commitments:
+### Middle term: demonstrate the core experiment
 
-- genetic-algorithm tower generation;
-- recommender settings;
+- implement the Flame-to-`dart_eval` bridge;
+- execute one small replaceable rule, such as damage calculation;
+- validate results and handle errors;
+- compare static and dynamic versions of the same rule;
+- measure execution time, memory where practical, and observable reliability;
+- implement only the minimum telemetry needed for the selected evaluation;
+- record whether the incubator is treated as a game mechanic, an optimisation
+  experiment, or both.
+
+### Later term: select and evaluate one application
+
+Choose the strongest evidence-supported application:
+
+- dynamic balancing;
+- genetic-algorithm configuration search;
+- a rule-based recommendation;
+- a limited configuration experiment; or
+- adaptive player-facing content;
 - dynamic telemetry collection;
-- multi-user scoreboards;
-- tower sharing or trading;
-- cryptographic uniqueness or provenance; and
-- A/B-style configuration experiments.
+- multi-user comparison or strategy sharing.
 
-If one of these becomes the selected application, record the decision and
-update the relevant GitHub Issues before expanding the implementation scope.
+Do not implement several applications merely to make the project appear
+larger. A well-evaluated narrow result is more appropriate for a 20-credit
+project.
+
+### Final term: dissertation and presentation
+
+- report the original Hot Reload hypothesis and why it was rejected as the
+  production mechanism;
+- explain the alternatives and decision criteria;
+- describe the selected architecture and its boundaries;
+- evaluate the technical result against measurable criteria;
+- state clearly what was demonstrated, what was not demonstrated, and what
+  would be required for a larger recommender or A/B-testing system.
+
+### Candidate extensions
+
+Candidate extensions (genetic algorithms, recommender settings, multi-user
+comparison and others) are described in the
+[Project Direction and Exploration Roadmap](Project-Direction). They are
+not simultaneous commitments: if one becomes the selected application, record
+the decision and update the relevant GitHub Issues before expanding the scope.
 
 ## Review points
 

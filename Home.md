@@ -1,33 +1,35 @@
+<!-- GENERATED from docs/wiki-home.md by make. Do not edit this copy: edit the source and run make publish-wiki. -->
+
 # Tower Defence Project Wiki
 
-This wiki contains the project's plan, time log, requirements, roadmap,
-decisions, and supervisor meeting minutes.
+This wiki contains the project's plan, architecture, decisions, requirements,
+time log, and supervisor meeting minutes.
 
 ## Documentation
 
-- [Project Plan](Project-Plan)
+- [Project Plan](Project-Plan): schedule and phases
+- [Architecture](Architecture): game structure and architecture decisions
+- [Project Decision Log](Decision-Log): decisions and their reasoning
+- [Project Direction and Exploration Roadmap](Project-Direction): research options and directions
+- [Functional Requirements](Functional-Requirements): user stories and acceptance criteria
 - [Time Log](Time-Log)
-- [Project Direction and Exploration Roadmap](Project-Direction)
-- [Project Decision Log](Decision-Log)
-- [Functional Requirements](Functional-Requirements)
+
+## Meeting minutes
+
 - [Meeting 1](Meeting-01)
 - [Meeting 2](Meeting-02)
 - [Meeting 3](Meeting-03)
 - [Meeting 4](Meeting-04)
 - [Meeting 5](Meeting-05)
+- [Meeting 6](Meeting-06)
 
-The pages are generated or copied from the source documents in the main
-repository. After changing the source documents, publish the updated wiki with:
+## Where these pages come from
+
+Every page in this wiki is generated from the source files in `docs/` in the
+main repository. **Do not edit pages here or in the local wiki clone**,
+because they are overwritten on every publish. Edit the file in `docs/`, then
+run:
 
 ```bash
 make publish-wiki
-```
-
-The command pulls the wiki repository, regenerates the Markdown pages, asks
-for a commit message, commits the changes, and pushes them to GitHub. The wiki
-clone is kept next to the main repository at
-`../tower-defence-final-project.wiki` by default. To use another location:
-
-```bash
-WIKI_REPO=/path/to/tower-defence-final-project.wiki make publish-wiki
 ```

@@ -1,3 +1,5 @@
+<!-- GENERATED from docs/meetings/meeting_04_minutes.tex by make. Do not edit this copy: edit the source and run make publish-wiki. -->
+
 # Achieved in Previous Week
 
 *Previous week: 13–20 October 2026*
