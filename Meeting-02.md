@@ -2,7 +2,7 @@
 
 # Achieved in Previous Week
 
-*Previous week: 22–29 September 2026*
+*Previous week: 29 September–6 October 2026*
 
 - Formulated the initial project concept and identified the first version of the game MVP.
 
@@ -24,7 +24,7 @@
 
 # Objectives for This Week
 
-*Upcoming week: 29 September–6 October 2026*
+*Upcoming week: 6–13 October 2026*
 
 - Gather user feedback on the proposed game concepts.
 
