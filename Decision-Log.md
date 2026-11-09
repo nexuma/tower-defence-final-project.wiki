@@ -2,7 +2,7 @@
 
 # Project Decision Log
 ## AI-use disclaimer
-No AI was used for generating this document. All logs should be added manually, no AI should be used here as this is an authoritative document. 
+No AI was used for generating this document. All logs should be added manually, no generative AI should be used here as this is an authoritative document. 
 ## Purpose
 This document will be used to keep track of the decisions that were actually made during this project and explain a bit about them. The document should help clarify why the project ended up where it is but won't go into details. The issues on the GitHub repository and the meeting minutes should be a bit clearer.
 ## Decision log
