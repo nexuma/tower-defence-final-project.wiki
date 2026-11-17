@@ -26,7 +26,7 @@
 
 # Objectives for This Week
 
-*Upcoming week: 3–10 November 2026*
+*Upcoming weeks: 3–17 November 2026 (no meeting was held on 10 November)*
 
 - Create an initial experiment for passing combat information from the Flame game to the `dart_eval` sandbox.
 
