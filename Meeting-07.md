@@ -40,7 +40,7 @@
 
 - **Interviews and ethics:** Early interviews are planned to guide the game and the research. After a short, non-technical explanation of dynamic loading and of the incubator, participants will be asked which aesthetic they prefer (cute or more intense and edgy), whether the incubator sounds appealing, and what they would find fun.
 
-  - **Solution:** Obtain the ethics checklist and have participants sign it before the interviews.
+  - **Solution:** Obtain the ethics checklist, to be signed by the student and supervisor, and obtain consent from participants before the interviews.
 
 # Objectives for This Week
 
